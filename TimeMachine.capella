@@ -243,19 +243,19 @@
           <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="ea6bf214-746c-4e8d-b47b-006607ea6cf4"
               name="Seat" abstractType="#a3c6932a-c898-454a-8fa5-40f0dfa456ff"/>
           <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="48852797-cbf9-4d2c-a820-4b1993536ca2"
-              name="Wheel" abstractType="#2ab27be5-48b7-4eec-b2ed-e997e4b286f5"/>
+              name="Car Floor" abstractType="#2ab27be5-48b7-4eec-b2ed-e997e4b286f5"/>
           <ownedComponentRealizations xsi:type="org.polarsys.capella.core.data.cs:ComponentRealization"
               id="265852ea-1769-45de-b2cd-3e021dab3c75" targetElement="#20603e2b-b9df-4e1f-a7f2-ed94495d3468"
               sourceElement="#4a566e0a-b628-4e09-a1a4-f6bc75007387"/>
           <ownedPhysicalLinks xsi:type="org.polarsys.capella.core.data.cs:PhysicalLink"
-              id="5b0085d7-6a48-4e79-9640-a774c6e311d0" name="PL 1" linkEnds="#ca0c2e5a-6cfa-410f-8d39-34c5f4994d70 #6895f647-d22d-4802-9c92-001dc36d8b33"/>
+              id="5b0085d7-6a48-4e79-9640-a774c6e311d0" name="Rail" linkEnds="#ca0c2e5a-6cfa-410f-8d39-34c5f4994d70 #6895f647-d22d-4802-9c92-001dc36d8b33"/>
           <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
               id="a3c6932a-c898-454a-8fa5-40f0dfa456ff" name="Seat" nature="NODE">
             <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:PhysicalPort"
                 id="ca0c2e5a-6cfa-410f-8d39-34c5f4994d70" name="PP 1"/>
           </ownedPhysicalComponents>
           <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
-              id="2ab27be5-48b7-4eec-b2ed-e997e4b286f5" name="Wheel" nature="NODE">
+              id="2ab27be5-48b7-4eec-b2ed-e997e4b286f5" name="Car Floor" nature="NODE">
             <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:PhysicalPort"
                 id="6895f647-d22d-4802-9c92-001dc36d8b33" name="PP 1"/>
           </ownedPhysicalComponents>
