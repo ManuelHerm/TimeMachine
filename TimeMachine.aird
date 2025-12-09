@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:concern="http://www.eclipse.org/sirius/diagram/description/concern/1.1.0" xmlns:description="http://www.eclipse.org/sirius/description/1.1.0" xmlns:description_1="http://www.eclipse.org/sirius/diagram/description/1.1.0" xmlns:diagram="http://www.eclipse.org/sirius/diagram/1.1.0" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:filter="http://www.eclipse.org/sirius/diagram/description/filter/1.1.0" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:org.polarsys.capella.core.data.cs="http://www.polarsys.org/capella/core/cs/6.0.0" xmlns:org.polarsys.capella.core.data.pa="http://www.polarsys.org/capella/core/pa/6.0.0" xmlns:style="http://www.eclipse.org/sirius/diagram/description/style/1.1.0" xmlns:viewpoint="http://www.eclipse.org/sirius/1.1.0" xsi:schemaLocation="http://www.eclipse.org/sirius/diagram/description/concern/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description/concern http://www.eclipse.org/sirius/description/1.1.0 http://www.eclipse.org/sirius/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/filter/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description/filter http://www.eclipse.org/sirius/diagram/description/style/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description/style">
+  <viewpoint:DAnalysis uid="_6YnFINT9EfC9r5FDgOyCPQ" selectedViews="_6jk_ANT9EfC9r5FDgOyCPQ _6mfJENT9EfC9r5FDgOyCPQ _6s89cNT9EfC9r5FDgOyCPQ _6tcssNT9EfC9r5FDgOyCPQ _6ucyQNT9EfC9r5FDgOyCPQ _6vqTMNT9EfC9r5FDgOyCPQ _6wL3oNT9EfC9r5FDgOyCPQ" version="15.1.0.202211301600">
+    <semanticResources>TimeMachine.afm</semanticResources>
+    <semanticResources>TimeMachine.capella</semanticResources>
+    <ownedViews xmi:type="viewpoint:DView" uid="_6jk_ANT9EfC9r5FDgOyCPQ">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.polarsys.kitalpha.ad.integration.sirius/description/ad.odesign#//@ownedViewpoints[name='ad']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_6mfJENT9EfC9r5FDgOyCPQ">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_6s89cNT9EfC9r5FDgOyCPQ">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/physical.odesign#//@ownedViewpoints[name='Physical%20Architecture']"/>
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_AYEtMNT-EfC9r5FDgOyCPQ" name="[PAB] Structure" repPath="#_AXzAYNT-EfC9r5FDgOyCPQ" changeId="1765284812115">
+        <eAnnotations xmi:type="description:DAnnotation" uid="_AYdHsNT-EfC9r5FDgOyCPQ" source="https://www.polarsys.org/capella/dannotation/DesactivatedFilters">
+          <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_AYduwNT-EfC9r5FDgOyCPQ" key="hide.computed.component.exchanges.filter" value="true"/>
+          <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_AYduwdT-EfC9r5FDgOyCPQ" key="hide.computed.physical.links.filter" value="true"/>
+        </eAnnotations>
+        <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/physical.odesign#//@ownedViewpoints[name='Physical%20Architecture']/@ownedRepresentations[name='Physical%20Architecture%20Blank']"/>
+        <target xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponentPkg" href="TimeMachine.capella#e20faedb-5d2f-48cb-b039-6820112a0ef8"/>
+      </ownedRepresentationDescriptors>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_6tcssNT9EfC9r5FDgOyCPQ">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_6ucyQNT9EfC9r5FDgOyCPQ">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/context.odesign#//@ownedViewpoints[name='System%20Analysis']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_6vqTMNT9EfC9r5FDgOyCPQ">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/logical.odesign#//@ownedViewpoints[name='Logical%20Architecture']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_6wL3oNT9EfC9r5FDgOyCPQ">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']"/>
+    </ownedViews>
+  </viewpoint:DAnalysis>
+  <diagram:DSemanticDiagram uid="_AXzAYNT-EfC9r5FDgOyCPQ">
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_AYT9wNT-EfC9r5FDgOyCPQ" source="GMF_DIAGRAMS">
+      <data xmi:type="notation:Diagram" xmi:id="_AYT9wdT-EfC9r5FDgOyCPQ" type="Sirius" element="_AXzAYNT-EfC9r5FDgOyCPQ" measurementUnit="Pixel">
+        <children xmi:type="notation:Node" xmi:id="_BSH6oNT-EfC9r5FDgOyCPQ" type="2002" element="_BQrwMNT-EfC9r5FDgOyCPQ">
+          <children xmi:type="notation:Node" xmi:id="_BSJv0NT-EfC9r5FDgOyCPQ" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_BSLlANT-EfC9r5FDgOyCPQ" type="7001">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_BSLlAdT-EfC9r5FDgOyCPQ"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_BSLlAtT-EfC9r5FDgOyCPQ"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_EQz5UNT-EfC9r5FDgOyCPQ" type="3012" element="_EQYbgNT-EfC9r5FDgOyCPQ">
+            <children xmi:type="notation:Node" xmi:id="_EQ0gYNT-EfC9r5FDgOyCPQ" visible="false" type="5010">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_EQ0gYdT-EfC9r5FDgOyCPQ" y="11"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_EQ28oNT-EfC9r5FDgOyCPQ" type="3003" element="_EQaQsNT-EfC9r5FDgOyCPQ">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_EQ28odT-EfC9r5FDgOyCPQ" fontName="Noto Sans"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_EQ28otT-EfC9r5FDgOyCPQ"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_EQz5UdT-EfC9r5FDgOyCPQ" fontName="Noto Sans" fontHeight="8"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_EQz5UtT-EfC9r5FDgOyCPQ" x="243" y="60" width="10" height="10"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_BSH6odT-EfC9r5FDgOyCPQ" fontName="Noto Sans" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BSH6otT-EfC9r5FDgOyCPQ" x="420" y="230" width="253" height="143"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_CdYz4NT-EfC9r5FDgOyCPQ" type="2002" element="_CdOb0NT-EfC9r5FDgOyCPQ">
+          <children xmi:type="notation:Node" xmi:id="_CdYz49T-EfC9r5FDgOyCPQ" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_CdZa8NT-EfC9r5FDgOyCPQ" type="7001">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_CdZa8dT-EfC9r5FDgOyCPQ"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_CdZa8tT-EfC9r5FDgOyCPQ"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_EQ3jsNT-EfC9r5FDgOyCPQ" type="3012" element="_EQcF4NT-EfC9r5FDgOyCPQ">
+            <children xmi:type="notation:Node" xmi:id="_EQ3js9T-EfC9r5FDgOyCPQ" visible="false" type="5010">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_EQ3jtNT-EfC9r5FDgOyCPQ" y="11"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_EQ4KwNT-EfC9r5FDgOyCPQ" type="3003" element="_EQcs8NT-EfC9r5FDgOyCPQ">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_EQ4KwdT-EfC9r5FDgOyCPQ" fontName="Noto Sans"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_EQ4KwtT-EfC9r5FDgOyCPQ"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_EQ3jsdT-EfC9r5FDgOyCPQ" fontName="Noto Sans" fontHeight="8"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_EQ3jstT-EfC9r5FDgOyCPQ" x="-2" y="60" width="10" height="10"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_CdYz4dT-EfC9r5FDgOyCPQ" fontName="Noto Sans" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_CdYz4tT-EfC9r5FDgOyCPQ" x="890" y="230" width="213" height="143"/>
+        </children>
+        <styles xmi:type="notation:DiagramStyle" xmi:id="_AYT9wtT-EfC9r5FDgOyCPQ"/>
+        <edges xmi:type="notation:Edge" xmi:id="_EQ7OENT-EfC9r5FDgOyCPQ" type="4001" element="_EQfwQNT-EfC9r5FDgOyCPQ" source="_EQz5UNT-EfC9r5FDgOyCPQ" target="_EQ3jsNT-EfC9r5FDgOyCPQ">
+          <children xmi:type="notation:Node" xmi:id="_EQ71INT-EfC9r5FDgOyCPQ" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_EQ71IdT-EfC9r5FDgOyCPQ" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_EQ9qUNT-EfC9r5FDgOyCPQ" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_EQ9qUdT-EfC9r5FDgOyCPQ" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_EQ9qUtT-EfC9r5FDgOyCPQ" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_EQ9qU9T-EfC9r5FDgOyCPQ" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_EQ7OEdT-EfC9r5FDgOyCPQ" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_EQ7OEtT-EfC9r5FDgOyCPQ" fontColor="16777215" fontName="Noto Sans" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_EQ7OE9T-EfC9r5FDgOyCPQ" points="[5, 0, -220, 0]$[220, 0, -5, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_EQ_fgNT-EfC9r5FDgOyCPQ" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_EQ_fgdT-EfC9r5FDgOyCPQ" id="(0.5,0.5)"/>
+        </edges>
+      </data>
+    </ownedAnnotationEntries>
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_AY3XYNT-EfC9r5FDgOyCPQ" source="DANNOTATION_CUSTOMIZATION_KEY">
+      <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="_AY3-cNT-EfC9r5FDgOyCPQ"/>
+    </ownedAnnotationEntries>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_BQrwMNT-EfC9r5FDgOyCPQ" name="PC 1">
+      <target xmi:type="org.polarsys.capella.core.data.cs:Part" href="TimeMachine.capella#ea6bf214-746c-4e8d-b47b-006607ea6cf4"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.cs:Part" href="TimeMachine.capella#ea6bf214-746c-4e8d-b47b-006607ea6cf4"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="TimeMachine.capella#a3c6932a-c898-454a-8fa5-40f0dfa456ff"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_EQYbgNT-EfC9r5FDgOyCPQ" name="PP 1" outgoingEdges="_EQfwQNT-EfC9r5FDgOyCPQ" width="1" height="1">
+        <target xmi:type="org.polarsys.capella.core.data.cs:PhysicalPort" href="TimeMachine.capella#ca0c2e5a-6cfa-410f-8d39-34c5f4994d70"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.cs:PhysicalPort" href="TimeMachine.capella#ca0c2e5a-6cfa-410f-8d39-34c5f4994d70"/>
+        <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_EQbe0NT-EfC9r5FDgOyCPQ"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_EQaQsNT-EfC9r5FDgOyCPQ" showIcon="false" borderSize="1" borderSizeComputationExpression="1" borderColor="123,105,79" hideLabelByDefault="true" color="255,244,119">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/physical.odesign#//@ownedViewpoints[name='Physical%20Architecture']/@ownedRepresentations[name='Physical%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='PAB_PC']/@borderedNodeMappings[name='PAB_Port']/@conditionnalStyles.0/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/physical.odesign#//@ownedViewpoints[name='Physical%20Architecture']/@ownedRepresentations[name='Physical%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='PAB_PC']/@borderedNodeMappings[name='PAB_Port']"/>
+      </ownedBorderedNodes>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_BQ3WYNT-EfC9r5FDgOyCPQ" borderSize="1" borderSizeComputationExpression="1" borderColor="123,105,79" backgroundStyle="GradientTopToBottom" backgroundColor="255,255,220" foregroundColor="255,252,183">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/physical.odesign#//@ownedViewpoints[name='Physical%20Architecture']/@ownedRepresentations[name='Physical%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='PAB_PC']/@conditionnalStyles.2/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/physical.odesign#//@ownedViewpoints[name='Physical%20Architecture']/@ownedRepresentations[name='Physical%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='PAB_PC']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_CdOb0NT-EfC9r5FDgOyCPQ" name="PC 2">
+      <target xmi:type="org.polarsys.capella.core.data.cs:Part" href="TimeMachine.capella#48852797-cbf9-4d2c-a820-4b1993536ca2"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.cs:Part" href="TimeMachine.capella#48852797-cbf9-4d2c-a820-4b1993536ca2"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="TimeMachine.capella#2ab27be5-48b7-4eec-b2ed-e997e4b286f5"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_EQcF4NT-EfC9r5FDgOyCPQ" name="PP 1" incomingEdges="_EQfwQNT-EfC9r5FDgOyCPQ" width="1" height="1">
+        <target xmi:type="org.polarsys.capella.core.data.cs:PhysicalPort" href="TimeMachine.capella#6895f647-d22d-4802-9c92-001dc36d8b33"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.cs:PhysicalPort" href="TimeMachine.capella#6895f647-d22d-4802-9c92-001dc36d8b33"/>
+        <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_EQcs8tT-EfC9r5FDgOyCPQ"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_EQcs8NT-EfC9r5FDgOyCPQ" showIcon="false" borderSize="1" borderSizeComputationExpression="1" borderColor="123,105,79" hideLabelByDefault="true" color="255,244,119">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/physical.odesign#//@ownedViewpoints[name='Physical%20Architecture']/@ownedRepresentations[name='Physical%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='PAB_PC']/@borderedNodeMappings[name='PAB_Port']/@conditionnalStyles.0/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/physical.odesign#//@ownedViewpoints[name='Physical%20Architecture']/@ownedRepresentations[name='Physical%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='PAB_PC']/@borderedNodeMappings[name='PAB_Port']"/>
+      </ownedBorderedNodes>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_CdPC4NT-EfC9r5FDgOyCPQ" borderSize="1" borderSizeComputationExpression="1" borderColor="123,105,79" backgroundStyle="GradientTopToBottom" backgroundColor="255,255,220" foregroundColor="255,252,183">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/physical.odesign#//@ownedViewpoints[name='Physical%20Architecture']/@ownedRepresentations[name='Physical%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='PAB_PC']/@conditionnalStyles.2/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/physical.odesign#//@ownedViewpoints[name='Physical%20Architecture']/@ownedRepresentations[name='Physical%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='PAB_PC']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_EQfwQNT-EfC9r5FDgOyCPQ" name="PL 1" sourceNode="_EQYbgNT-EfC9r5FDgOyCPQ" targetNode="_EQcF4NT-EfC9r5FDgOyCPQ" beginLabel="." endLabel=".">
+      <target xmi:type="org.polarsys.capella.core.data.cs:PhysicalLink" href="TimeMachine.capella#5b0085d7-6a48-4e79-9640-a774c6e311d0"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.cs:PhysicalLink" href="TimeMachine.capella#5b0085d7-6a48-4e79-9640-a774c6e311d0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_EQhlcNT-EfC9r5FDgOyCPQ" targetArrow="NoDecoration" centered="Both" strokeColor="239,41,41">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/physical.odesign#//@ownedViewpoints[name='Physical%20Architecture']/@ownedRepresentations[name='Physical%20Architecture%20Blank']/@defaultLayer/@edgeMappings[name='PAB_PhysicalLink']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_EQiMgNT-EfC9r5FDgOyCPQ" labelColor="255,255,255"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_EQiMgtT-EfC9r5FDgOyCPQ" labelColor="239,41,41"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_EQiMgdT-EfC9r5FDgOyCPQ" labelColor="255,255,255"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/physical.odesign#//@ownedViewpoints[name='Physical%20Architecture']/@ownedRepresentations[name='Physical%20Architecture%20Blank']/@defaultLayer/@edgeMappings[name='PAB_PhysicalLink']"/>
+    </ownedDiagramElements>
+    <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/physical.odesign#//@ownedViewpoints[name='Physical%20Architecture']/@ownedRepresentations[name='Physical%20Architecture%20Blank']"/>
+    <currentConcern xmi:type="concern:ConcernDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/physical.odesign#//@ownedViewpoints[name='Physical%20Architecture']/@ownedRepresentations[name='Physical%20Architecture%20Blank']/@concerns/@ownedConcernDescriptions.0"/>
+    <activatedFilters xmi:type="filter:CompositeFilterDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/physical.odesign#//@ownedViewpoints[name='Physical%20Architecture']/@ownedRepresentations[name='Physical%20Architecture%20Blank']/@filters[name='hide.simplified.diagram.based.component.exchanges.filter']"/>
+    <activatedFilters xmi:type="filter:CompositeFilterDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/physical.odesign#//@ownedViewpoints[name='Physical%20Architecture']/@ownedRepresentations[name='Physical%20Architecture%20Blank']/@filters[name='hide.simplified.group.of.component.exchanges.filter']"/>
+    <activatedFilters xmi:type="filter:CompositeFilterDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/physical.odesign#//@ownedViewpoints[name='Physical%20Architecture']/@ownedRepresentations[name='Physical%20Architecture%20Blank']/@filters[name='hide.simplified.oriented.grouped.component.exchanges.filter']"/>
+    <activatedFilters xmi:type="filter:CompositeFilterDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/physical.odesign#//@ownedViewpoints[name='Physical%20Architecture']/@ownedRepresentations[name='Physical%20Architecture%20Blank']/@filters[name='hide.sequencing.information.filter']"/>
+    <activatedFilters xmi:type="filter:CompositeFilterDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/physical.odesign#//@ownedViewpoints[name='Physical%20Architecture']/@ownedRepresentations[name='Physical%20Architecture%20Blank']/@filters[name='hide.overlappedphysical.paths.label.filter']"/>
+    <activatedFilters xmi:type="filter:CompositeFilterDescription" href="platform:/plugin/org.polarsys.kitalpha.ad.integration.sirius/description/ad.odesign#//@ownedViewpoints[name='ad']/@ownedRepresentations[name='AD%20diagram']/@filters[name='ModelExtensionFilter']"/>
+    <activatedFilters xmi:type="filter:CompositeFilterDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/physical.odesign#//@ownedViewpoints[name='Physical%20Architecture']/@ownedRepresentations[name='Physical%20Architecture%20Blank']/@filters[name='hide.overlappedfunctional.chains.label.filter']"/>
+    <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="_AX344NT-EfC9r5FDgOyCPQ"/>
+    <activatedLayers xmi:type="description_1:Layer" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/physical.odesign#//@ownedViewpoints[name='Physical%20Architecture']/@ownedRepresentations[name='Physical%20Architecture%20Blank']/@defaultLayer"/>
+    <target xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponentPkg" href="TimeMachine.capella#e20faedb-5d2f-48cb-b039-6820112a0ef8"/>
+  </diagram:DSemanticDiagram>
+</xmi:XMI>
