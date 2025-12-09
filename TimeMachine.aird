@@ -11,7 +11,7 @@
     </ownedViews>
     <ownedViews xmi:type="viewpoint:DView" uid="_6s89cNT9EfC9r5FDgOyCPQ">
       <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/physical.odesign#//@ownedViewpoints[name='Physical%20Architecture']"/>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_AYEtMNT-EfC9r5FDgOyCPQ" name="[PAB] Structure" repPath="#_AXzAYNT-EfC9r5FDgOyCPQ" changeId="1765284812115">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_AYEtMNT-EfC9r5FDgOyCPQ" name="[PAB] Structure" repPath="#_AXzAYNT-EfC9r5FDgOyCPQ" changeId="1765284956365">
         <eAnnotations xmi:type="description:DAnnotation" uid="_AYdHsNT-EfC9r5FDgOyCPQ" source="https://www.polarsys.org/capella/dannotation/DesactivatedFilters">
           <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_AYduwNT-EfC9r5FDgOyCPQ" key="hide.computed.component.exchanges.filter" value="true"/>
           <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_AYduwdT-EfC9r5FDgOyCPQ" key="hide.computed.physical.links.filter" value="true"/>
@@ -98,7 +98,7 @@
     <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_AY3XYNT-EfC9r5FDgOyCPQ" source="DANNOTATION_CUSTOMIZATION_KEY">
       <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="_AY3-cNT-EfC9r5FDgOyCPQ"/>
     </ownedAnnotationEntries>
-    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_BQrwMNT-EfC9r5FDgOyCPQ" name="PC 1">
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_BQrwMNT-EfC9r5FDgOyCPQ" name="Seat">
       <target xmi:type="org.polarsys.capella.core.data.cs:Part" href="TimeMachine.capella#ea6bf214-746c-4e8d-b47b-006607ea6cf4"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.cs:Part" href="TimeMachine.capella#ea6bf214-746c-4e8d-b47b-006607ea6cf4"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="TimeMachine.capella#a3c6932a-c898-454a-8fa5-40f0dfa456ff"/>
@@ -116,7 +116,7 @@
       </ownedStyle>
       <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/physical.odesign#//@ownedViewpoints[name='Physical%20Architecture']/@ownedRepresentations[name='Physical%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='PAB_PC']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_CdOb0NT-EfC9r5FDgOyCPQ" name="PC 2">
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_CdOb0NT-EfC9r5FDgOyCPQ" name="Wheel">
       <target xmi:type="org.polarsys.capella.core.data.cs:Part" href="TimeMachine.capella#48852797-cbf9-4d2c-a820-4b1993536ca2"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.cs:Part" href="TimeMachine.capella#48852797-cbf9-4d2c-a820-4b1993536ca2"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="TimeMachine.capella#2ab27be5-48b7-4eec-b2ed-e997e4b286f5"/>
